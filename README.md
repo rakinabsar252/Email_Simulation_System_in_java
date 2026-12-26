@@ -1,5 +1,4 @@
-# Email_Simulation_System
-# MailBox — Email_Simulation_System_in_java
+# MailBox — Email Simulation System in Java
 
 A Java-based client-server email simulation application with a modern Swing GUI. Users can register, log in, compose and send emails, manage their inbox/outbox, and exchange file attachments — all over a local TCP connection.
 
